@@ -1,0 +1,32 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "X4V6DS625A.com.ostello.ostello-ai"
+        ],
+        "paths": [
+          "/plan/*",
+          "/shorts/*",
+          "/Explore/*",
+          "/freecourse/*",
+          "/institute/*",
+          "/home/study/*",
+          "/book-session/*",
+          "/storeProductPdfView/*",
+          "!/payment/status/*",
+          "/home/*",
+          "/seeAllPaidCourses/*",
+          "/seeAllNotes/*",
+          "/seeAllEssentialCourses/*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "X4V6DS625A.com.ostello.ostello-ai"
+    ]
+  }
+}

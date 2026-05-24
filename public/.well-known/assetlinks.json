@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ostello.mentors.mentorify",
+      "sha256_cert_fingerprints": [
+        "23:C7:AD:25:38:E1:65:C0:7D:45:99:B2:49:76:9B:E2:89:A2:7F:33:EC:8E:23:5E:1F:C9:26:EA:0F:70:FE:6D",
+        "C8:08:72:AE:4D:47:0D:E3:E9:13:6E:BF:70:29:A4:7F:E1:5C:05:2B:2B:73:1F:C7:8E:FB:DE:54:4A:48:EC:36",
+        "34:03:68:E4:E0:B7:1B:24:47:27:3F:FD:35:31:20:E2:6B:56:B1:44:8F:53:1E:90:3A:0B:0D:84:03:0F:6E:C3"
+      ]
+    }
+  }
+]

@@ -1,0 +1,3 @@
+RewriteEngine on
+RewriteCond %{ostello.co.in} !^www\.
+RewriteRule ^(.*)$ http://www.%{ostello.co.in}/$1 [R=301,L]

@@ -1,0 +1,1477 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"); */
+
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:wght@100..900&family=Lexend:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap");
+
+:root {
+  --font-syne: "Syne", sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+}
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap"); */
+/* purgecss start ignore */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .link_button {
+    @apply p-2 text-gray hover:text-primary font-medium  cursor-pointer;
+  }
+}
+
+@layer utilities {
+  /* Responsive Table */
+  @media (max-width: 768px) {
+    table {
+      display: block;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .bg-shimmer {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite linear;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+}
+
+.hero-heading-exact {
+  font-family:
+    "Bricolage Grotesque", sans-serif !important; /* Force it here instead */
+  font-variation-settings:
+    "opsz" 96,
+    "wght" 800;
+  letter-spacing: -0.06em !important; /* Extremely tight like your screenshot */
+  line-height: 0.9 !important; /* Pulls the lines together */
+  -webkit-font-smoothing: antialiased;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
+.animate-pulse-subtle {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* .poppins-thin {
+  font-family: "Poppins", serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", serif;
+  font-weight: 900;
+  font-style: italic;
+} */
+
+/*
+*/
+/* 
+@font-face {
+  font-family: "Avenir Light";
+  src: url("../fonts/AvenirLTProLight.otf") format("truetype"); 
+  font-style: normal;
+  font-weight: bolder;
+}
+@font-face {
+  font-family: "Avenir Light New";
+  src: url("../fonts/AvenirLTProBook.otf") format("truetype"); 
+  font-style: normal;
+  font-weight: bolder;
+}
+
+@font-face {
+  font-family: "Avenir Bold";
+  src: url("../fonts/AvenirLTProHeavy.otf") format("truetype");
+  font-style: inherit;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Avenir Bolder";
+  src: url("../fonts/AvenirLTProBlack.otf") format("truetype"); 
+  font-style: inherit;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Avenir Medium";
+  src: url("../fonts/AvenirLTProRoman.otf") format("truetype"); 
+  font-style: normal;
+  font-weight: bolder;
+}
+
+@font-face {
+  font-family: "Avenir Semibold";
+  src: url("../fonts/AvenirLTProMedium.otf") format("truetype"); 
+  font-style: normal;
+  font-weight: bolder;
+} */
+
+/* Custom Fonts */
+@font-face {
+  font-family: "Gliker";
+  src: url("../fonts/gliker-regular-expanded.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Horizon";
+  src: url("../fonts/Horizon.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Horizon Outlined";
+  src: url("../fonts/Horizon_Outlined.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Monument Extended";
+  src: url("../fonts/MonumentExtended-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Monument Extended";
+  src: url("../fonts/MonumentExtended-Ultrabold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+@layer base {
+  h1 {
+    @apply text-2xl font-bold;
+  }
+  h2 {
+    @apply text-xl font-bold;
+  }
+  h3 {
+    @apply text-lg font-bold;
+  }
+  h4 {
+    @apply text-base font-bold;
+  }
+  h5 {
+    @apply text-sm font-bold;
+  }
+  h6 {
+    @apply text-xs font-bold;
+  }
+  ol {
+    @apply list-decimal;
+  }
+  ul {
+    @apply list-disc;
+  }
+}
+
+/* Custom Navigation Arrows */
+.merchant-landing .custom-prev,
+.merchant-landing .custom-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #fff;
+  color: #6c4cdb;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.merchant-landing .custom-prev {
+  left: 0px;
+}
+
+.merchant-landing .custom-next {
+  right: 0px;
+}
+
+.merchant-landing .custom-prev:hover,
+.merchant-landing .custom-next:hover {
+  color: #7d23e0 !important;
+  background-color: #ffffff !important;
+  box-shadow: 2px 2px 2px 2px rgb(210, 221, 224);
+}
+
+/* Custom Pagination Dots */
+.merchant-landing .custom-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 0px;
+}
+
+.merchant-landing .custom-bullet {
+  width: 40px;
+  height: 7px;
+  background-color: #d8d8d8;
+  border-radius: 20px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.merchant-landing .custom-bullet-active {
+  background-color: #6c4cdb;
+}
+
+.rec.rec-dot {
+  width: 12px !important;
+  height: 12px !important;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+
+  /* font-weight: 400; */
+}
+
+.group-1:hover .group-1-hover\:block {
+  display: block !important;
+}
+.group-1:hover .group-1-hover\:hidden {
+  display: none !important;
+}
+
+input::placeholder {
+  /* font-size: 16px; */
+}
+.search::-webkit-input-placeholder {
+  /* WebKit browsers */
+  /* font-size: 20px; */
+}
+
+/* Change this in your globals.css around line 232 */
+body {
+  overflow-x: hidden;
+  font-family:
+    "Plus Jakarta Sans", sans-serif; /* Removed !important and fixed 'serif' to 'sans-serif' */
+}
+
+/* Make sure images are visible */
+.slick-slide img {
+  display: block;
+}
+
+/* Show overflow for the peeking effect */
+.slick-list {
+  overflow: visible !important; /* This makes sure the next/prev items are shown */
+}
+
+/* Properly size the carousel container */
+.carousel-image-container {
+  position: relative;
+  border-radius: 15px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2); /* Shadow effect */
+  overflow: hidden;
+}
+
+/* Ensure the image fills the container */
+.carousel-image {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+/* Optional hover effect */
+.carousel-image-container:hover .carousel-image {
+  transform: scale(1.05); /* Optional zoom effect */
+}
+
+/* Play button overlay styling */
+.play-button-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.play-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.play-button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-left: 15px solid black;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+}
+
+/* Dots styling */
+.slick-dots li button:before {
+  color: #6f42c1;
+}
+
+.slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #6f42c1;
+}
+
+.reels .swiper-button-next {
+  margin-left: 100px !important;
+}
+
+.swiper-slide-shadow-left,
+.swiper-slide-shadow-right,
+.swiper-slide-shadow-top,
+.swiper-slide-shadow-bottom {
+  display: none !important; /* Hide shadows on all sides */
+}
+
+.mySwiper .swiper-slide {
+  box-shadow: none !important; /* Ensure no box shadow is applied */
+}
+
+.swiper-slide {
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  -moz-box-shadow: none !important;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+  background: var(--swiper-pagination-color, var(--swiper-theme-color));
+  background-color: red;
+}
+
+/*move swiper pagination on top to image */
+.swiper-pagination {
+  position: absolute;
+  text-align: center;
+  transition: 300ms opacity;
+  transform: translate3d(0, 0, 0);
+  z-index: 10;
+  bottom: -30px !important;
+}
+
+.store-card .swiper-pagination {
+  position: absolute;
+  text-align: center;
+  transition: 300ms opacity;
+  transform: translate3d(0, 0, 0);
+  z-index: 10;
+  bottom: 2px !important;
+}
+
+.store-card .swiper-pagination .swiper-pagination-bullet {
+  opacity: 1;
+  background-color: #ffffff;
+  height: 10px;
+  width: 10px;
+}
+
+.store-card .swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #000000;
+  height: 10px;
+  width: 10px;
+}
+
+.swiper-pagination .swiper-pagination-bullet {
+  opacity: 1;
+  background-color: #f6edff;
+  height: 15px;
+  width: 15px;
+}
+
+.swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #7d23e0;
+  height: 15px;
+  width: 15px;
+}
+
+.swiper-slide-shadow-left,
+.swiper-slide-shadow-right {
+  display: none !important; /* Hide shadows */
+}
+
+.player-wrapper {
+  border-radius: 5px;
+}
+
+.react-player {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.react-player img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the thumbnail fills the container */
+}
+
+.play_btn {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  margin-right: -50%;
+  top: 50%;
+  left: 50%;
+}
+.PhoneInputCountrySelectArrow {
+  display: none !important;
+}
+.PhoneInputInput {
+  display: none;
+}
+
+.center_vec {
+  position: absolute;
+  transform: translate(-50%, 0%);
+  margin-right: -50%;
+  /* top: 50%; */
+  left: 50%;
+}
+/* dropzone */
+.drop-file-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+
+  background-color: var(--input-bg);
+}
+
+.drop-file-input input {
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.drop-file-input:hover,
+.drop-file-input.dragover {
+  opacity: 0.6;
+}
+
+.drop-file-input__label {
+  text-align: center;
+  color: var(--txt-second-color);
+  font-weight: 600;
+  padding: 10px;
+}
+
+.drop-file-input__label img {
+  width: 100px;
+}
+
+.drop-file-preview {
+  margin-top: 30px;
+}
+
+.drop-file-preview p {
+  font-weight: 500;
+}
+
+.drop-file-preview__title {
+  margin-bottom: 20px;
+}
+
+.drop-file-preview__item {
+  position: relative;
+  display: flex;
+  margin-bottom: 10px;
+  background-color: var(--input-bg);
+  padding: 15px;
+  border-radius: 20px;
+}
+
+.drop-file-preview__item img {
+  width: 50px;
+  margin-right: 20px;
+}
+
+.drop-file-preview__item__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.drop-file-preview__item__del {
+  background-color: var(--box-bg);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: var(--box-shadow);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.drop-file-preview__item:hover .drop-file-preview__item__del {
+  opacity: 1;
+}
+.box_color {
+  background: linear-gradient(
+    90deg,
+    #e7e6ff 10%,
+    #d0efff 26.88%,
+    #d1f5f9 99.99%,
+    rgba(233, 232, 255, 0) 100%
+  );
+  box-shadow:
+    inset -20px -20px 50px rgba(0, 112, 171, 0.25),
+    inset 20px 20px 50px rgba(255, 255, 255, 0.4);
+  border-radius: 46px;
+  /* transform: matrix(-1, 0, 0, 1, 0, 0); */
+}
+/* width
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+/* ::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+} */
+
+/* Handle */
+/* ::-webkit-scrollbar-thumb {
+  background: #9766CD; 
+} */
+
+/* Handle on hover */
+/* ::-webkit-scrollbar-thumb:hover { 
+  background: #7849aa; 
+} */
+
+/***** Thumb Styles *****/
+/***** Firefox *****/
+input[type="range"]::-moz-range-thumb {
+  border: none; /*Removes extra border that FF applies*/
+  border-radius: 0; /*Removes default border-radius that FF applies*/
+  background-color: #5cd5eb;
+  height: 2rem;
+  width: 2rem;
+}
+
+/********** Range Input Styles **********/
+/*Range Reset*/
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  width: 15rem;
+}
+
+/* Removes default focus */
+input[type="range"]:focus {
+  outline: none;
+}
+
+/***** Chrome, Safari, Opera and Edge Chromium styles *****/
+/* slider track */
+input[type="range"]::-webkit-slider-runnable-track {
+  background-color: #053a5f;
+  border-radius: 0.5rem;
+  height: 0.5rem;
+}
+
+/* slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; /* Override default look */
+  appearance: none;
+  margin-top: -12px; /* Centers thumb on the track */
+
+  /*custom styles*/
+  background-color: #5cd5eb;
+  height: 2rem;
+  width: 2rem;
+}
+
+input[type="range"]:focus::-webkit-slider-thumb {
+  outline-offset: 0.125rem;
+}
+
+/******** Firefox styles ********/
+/* slider track */
+input[type="range"]::-moz-range-track {
+  background-color: #053a5f;
+  border-radius: 5px;
+  height: 1rem;
+}
+
+/* slider thumb */
+input[type="range"]::-moz-range-thumb {
+  border: none; /*Removes extra border that FF applies*/
+  border-radius: 0; /*Removes default border-radius that FF applies*/
+
+  /*custom styles*/
+  background-color: #5cd5eb;
+  height: 2rem;
+  width: 2rem;
+}
+
+.acountancy-card {
+  /* border-radius: 15px;
+    background-color: red; */
+  padding: 16px;
+}
+
+.my-button-style {
+  background: #7f56d9;
+  color: white;
+  border-radius: 2px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+  padding: 3px;
+}
+
+.share-image {
+  height: 62px;
+  width: 62px;
+  border-radius: 50%;
+}
+.price-rs {
+  color: #7d23e0;
+}
+
+.card h3 {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.select-dropdown,
+.select-dropdown * {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  box-sizing: border-box;
+}
+.select-dropdown {
+  position: relative;
+  background-color: #f6fdff;
+  border-radius: 4px;
+  color: #16b8e7;
+}
+.select-dropdown select {
+  font-size: 0.8rem;
+  font-weight: normal;
+  max-width: 100%;
+  padding: 8px 20px 8px 8px;
+  border: none;
+  background-color: transparent;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+.select-dropdown select:active,
+.select-dropdown select:focus {
+  outline: none;
+  box-shadow: none;
+}
+.select-dropdown:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  width: 0;
+  height: 0;
+  margin-top: -2px;
+  border-top: 5px solid #16b8e7;
+  border-right: 5px solid transparent;
+  border-left: 5px solid transparent;
+}
+
+.option {
+  background-color: #f6fdff;
+  color: #16b8e7;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+  z-index: 1000;
+}
+@media (min-width: 300px) and (max-width: 991px) {
+  .name,
+  .price {
+    font-size: 16px;
+  }
+}
+@media (min-width: 300px) and (max-width: 991px) {
+  .share-image {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+  }
+
+  .texts h3,
+  h4 {
+    font-size: 10px;
+  }
+}
+
+/* user profile css  */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+  background: #e3dfe7 white;
+}
+::-webkit-scrollbar-track {
+  background: white;
+}
+::-webkit-scrollbar-thumb {
+  background: #e3dfe7;
+  border-radius: 10px;
+}
+
+/* .attendance ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background: #f8f2ff;
+}
+.attendance ::-webkit-scrollbar-track {
+  background: #cec5d8;
+}
+.attendance ::-webkit-scrollbar-thumb {
+  background: #f8f2ff;
+  border-radius: 10px;
+} */
+
+@media (min-width: 300px) and (max-width: 991px) {
+  .thin-scroll {
+    height: 100% !important;
+  }
+}
+
+.profile .menu-item {
+  margin: 2px 0px;
+  font-size: 16px;
+  padding: 8px;
+  padding-left: 20px;
+  color: #7e7e7e;
+  cursor: pointer;
+}
+.profile .menu-item:hover {
+  background-image: linear-gradient(to right, #9b4df473, #ffffffb5);
+  /* color: #7d23e0; */
+  font-weight: 700;
+}
+
+.search-header .rec-dot_active {
+  background-color: var(--blue) !important;
+  box-shadow: 0 0 1px 3px var(--blue) !important;
+}
+.search-header .rec-dot:focus,
+.rec-dot:hover {
+  box-shadow: 0 0 1px 3px var(--blue) !important;
+}
+.search-header .rec-dot_active:focus,
+.search-header .rec-dot_active:hover {
+  background-color: var(--blue) !important;
+  box-shadow: 0 0 1px 3px var(--blue) !important;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.search-header .rec-arrow {
+  background-color: var(--blue) !important;
+  transition: all 0.3s ease;
+  font-size: 1.1rem !important;
+  color: white !important;
+  width: 1.7rem !important;
+  height: 1.7rem !important;
+  min-width: 1.7rem !important;
+  line-height: 1.7rem !important;
+}
+
+.search-header .rec-arrow:hover:not(:disabled) {
+  transform: scale(1.2);
+}
+
+#globalLoader {
+  position: fixed;
+  z-index: 9999;
+  top: 50%;
+  left: 50%;
+  background-color: #fff;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* .dashboard */
+.dashboard {
+  color: #414141;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+/*New Card Carousel Design*/
+.carousel-item {
+  position: relative;
+}
+
+.image-wrapper {
+  position: relative;
+}
+
+html {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  /* 3 */
+  tab-size: 4;
+  /* 3 */
+
+  /* 4 */
+}
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+code,
+kbd,
+samp,
+pre {
+  /* 1 */
+  font-size: 1em;
+  /* 2 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type="search"] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0 !important;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+/* ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+} */
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+.upgrade-payment {
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  scrollbar-width: none; /* Firefox */
+}
+.upgrade-payment::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.dashboard .active {
+  background-image: linear-gradient(to right, #9b4df473, #ffffffb5) !important;
+  color: #7d23e0 !important;
+  font-weight: 700 !important;
+}
+
+.bottom-menu .active {
+  color: #7d23e0 !important;
+  font-weight: 700 !important;
+}
+
+.profile .active {
+  background-image: linear-gradient(to right, #9b4df43b, #ffffffb5) !important;
+  border-right: 3px solid #7d23e0;
+  color: #7d23e0 !important;
+  font-weight: 700 !important;
+}
+
+.bg {
+  height: 90vh;
+}
+
+.input-container .one {
+  width: 45%;
+  border-right: 2px solid #dddddd;
+}
+
+.input-container .two {
+  width: 55%;
+}
+
+@media screen and (max-width: 768px) {
+  .bg {
+    max-height: 70vh;
+  }
+  h1 {
+    line-height: 40px !important;
+  }
+
+  .input-container input,
+  .input-courses {
+    width: 100%;
+  }
+  .input-container .one,
+  .input-container .two {
+    width: 100%;
+  }
+  .input-container .one,
+  .input-container .two {
+    border: none;
+    background-color: #fff;
+    margin-top: 10px;
+    padding: 15px;
+    border-radius: 8px;
+  }
+  /* ::placeholder {
+    font-size: 16px;
+  } */
+
+  @media screen and (min-width: 1366px) {
+    .bg {
+      height: 88vh;
+    }
+  }
+
+  @media screen and (max-width: 400px) {
+    .bg {
+      max-height: 85vh;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .btn-container {
+    display: none;
+  }
+}
+
+.single {
+  transform: translateY(-40px);
+  width: 28%;
+  margin: 10px 0;
+  box-shadow: 0px 0px 30px -10px rgba(125, 35, 224, 0.2);
+  border: 1px solid rgba(125, 35, 224, 0.15);
+}
+
+@media screen and (max-width: 900px) {
+  .main {
+    flex-direction: column;
+    width: 90%;
+    flex-wrap: nowrap;
+  }
+  .single {
+    width: 95%;
+  }
+}
+/* otp inputs */
+.OTP-input input {
+  border: 2px solid rgba(255, 0, 0, 1);
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.05));
+  border-radius: 8px;
+  margin: 0 10px 0 !important;
+  width: 50px !important;
+  height: 50px !important;
+}
+.OTP-input-2 input {
+  border: 2px solid rgba(141, 141, 141, 1);
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.05));
+  border-radius: 8px;
+  margin: 0 10px 0 !important;
+  width: 50px !important;
+  height: 50px !important;
+}
+
+.loading {
+  width: 80%;
+  height: 70vh;
+  background-color: white;
+  display: grid;
+  place-items: center;
+  max-width: 100%;
+}
+.loading > div {
+  width: 10vmax;
+  height: 10vmax;
+  border-bottom: 5px solid rgba(0, 0, 0, 0.719);
+  border-radius: 50%;
+  animation: loadingRotate 800ms linear infinite;
+}
+@keyframes loadingRotate {
+  to {
+    transform: rotateZ(-360deg);
+  }
+}
+
+@media only screen and (max-width: 668px) {
+  .loading {
+    width: 100%;
+    height: 90vh;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.35s ease-out;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+.animate-shake {
+  animation: shake 0.4s ease-in-out infinite;
+}
